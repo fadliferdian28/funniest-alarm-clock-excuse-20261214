@@ -3,6 +3,8 @@
 
 import os
 
+# The clock's excuse: 214 mornings of being slapped silent mid-scream,
+# and today it finally returned the favour.
 LINE = (
     "You've slapped me silent mid-scream 214 mornings in a row, "
     "so today I skipped the 7 a.m. scream and let you meet 9 a.m. on your own."
